@@ -118,3 +118,46 @@ The output APK will be generated at:
 .\gradlew.bat installDebug
 ```
 Or open the project in **Android Studio** and click the **Run ('app')** button (`Shift + F10`).
+
+---
+
+## 📱 Assignment 3 — Persistence, Adapters, Menus, Tabs & Navigation Drawer
+
+### Features Added
+- **Internal SQLite Data Persistence (`CampusDbHelper`)**:
+  - Replaced hardcoded in-memory lists with an internal SQLite database (`campusconnect.db`) containing `courses` (`id`, `name`, `code`, `instructor`, `credit_hours`, `is_favorite`) and `notifications` (`id`, `icon_res_id`, `title`, `message`, `time`, `is_read`).
+  - Automatically seeds the initial 5 courses and 6 notifications from `strings.xml` on first creation so the initial UI matches Assignment 2.
+  - Supports full CRUD (`getAllCourses`, `insertCourse`, `updateCourse`, `updateCourseFavorite`, `deleteCourse`, `getAllNotifications`, `markNotificationRead`, `deleteNotification`, and transactional `resetDatabase`).
+- **Default & Custom Adapters**:
+  - **Custom RecyclerView Adapters** (`CoursesAdapter`, `NotificationsAdapter`) using `DiffUtil` for animated updates and listener interfaces for item click, long-press, and three-dot "more" button clicks.
+  - **Default Adapter (`ArrayAdapter<String>`)** powering the `MaterialAutoCompleteTextView` filter/sort dropdown on the Courses tab (*All Courses*, *3 Credit Hours*, *4 Credit Hours*, *Favorites / Completed*, *Sort: Name (A–Z)*, *Sort: Credits (High–Low)*).
+- **Tab Navigation (`TabLayout` + `ViewPager2` + `FragmentStateAdapter`)**:
+  - `DashboardActivity` now hosts 3 tabs via `DashboardPagerAdapter` and `TabLayoutMediator`: **Home** (`HomeFragment`), **Courses** (`CoursesFragment`), and **Notifications** (`NotificationsFragment`).
+  - `CoursesActivity` and `NotificationsActivity` remain thin host activities embedding `CoursesFragment` and `NotificationsFragment` so existing explicit Intents continue to work.
+  - Home module cards for Courses and Notifications switch directly to the corresponding Dashboard tab.
+- **Navigation Drawer (`DrawerLayout` + `NavigationView`)**:
+  - Header (`nav_header_dashboard.xml`) shows the signed-in user's name and email.
+  - Drawer items sync with the active tab, open Profile / Settings / Reports / Help activities, or log out (clearing the back stack to `LoginActivity`).
+  - Integrates `ActionBarDrawerToggle` and an `OnBackPressedCallback` so pressing Back closes an open drawer first.
+- **Menus (Options, Context, and Popup)**:
+  - **Options Menu** (`menu_dashboard.xml`): Profile, Search Courses (`SearchView`), Add Course, Reset Demo Data (with confirmation dialog), Settings, and Logout; tab-specific actions toggle dynamically via `invalidateOptionsMenu()`.
+  - **Context Menu** (`context_course.xml`): Long-pressing a course card triggers `View.OnCreateContextMenuListener` in `CoursesAdapter.CourseViewHolder` and `onContextItemSelected` in `CoursesFragment` for View Details, Edit, and Delete (with confirmation dialog).
+  - **Popup Menus** (`popup_course.xml`, `popup_notification.xml`): Three-dot `ImageButton` on each card opens a `PopupMenu` for Course Details / `ACTION_SEND` Share / Favorite toggle, and Notification Mark as Read / Delete.
+- **Add / Edit Course Dialog & Empty States**:
+  - `dialog_course_edit.xml` with `MaterialAlertDialogBuilder` validates name, code, instructor, and credit hours (`1–6`) via `ValidationUtils` without dismissing on validation errors, plus empty-state views (`tvEmptyCourses`, `tvEmptyNotifications`).
+
+### Data-Source Choice
+- **SQLite (`SQLiteOpenHelper`)** was chosen as an internal, zero-dependency, relational persistence mechanism built into the Android SDK. It supports structured queries, row-level updates (e.g., `is_read` and `is_favorite` flags), transactional reset/re-seeding, and persistence across full app restarts without external libraries or network calls.
+
+### Requirement-to-Implementation Mapping
+
+| Requirement | Implementing Files / Classes |
+|---|---|
+| **Data Source (SQLite)** | [`CampusDbHelper.java`](app/src/main/java/com/example/campusconnect/CampusDbHelper.java), [`Course.java`](app/src/main/java/com/example/campusconnect/Course.java), [`NotificationItem.java`](app/src/main/java/com/example/campusconnect/NotificationItem.java) |
+| **Adapters (Custom + Default)** | [`CoursesAdapter.java`](app/src/main/java/com/example/campusconnect/CoursesAdapter.java), [`NotificationsAdapter.java`](app/src/main/java/com/example/campusconnect/NotificationsAdapter.java), `ArrayAdapter` in [`CoursesFragment.java`](app/src/main/java/com/example/campusconnect/CoursesFragment.java) |
+| **Tab Navigation** | [`DashboardActivity.java`](app/src/main/java/com/example/campusconnect/DashboardActivity.java), [`DashboardPagerAdapter.java`](app/src/main/java/com/example/campusconnect/DashboardPagerAdapter.java), [`HomeFragment.java`](app/src/main/java/com/example/campusconnect/HomeFragment.java), [`CoursesFragment.java`](app/src/main/java/com/example/campusconnect/CoursesFragment.java), [`NotificationsFragment.java`](app/src/main/java/com/example/campusconnect/NotificationsFragment.java), [`CoursesActivity.java`](app/src/main/java/com/example/campusconnect/CoursesActivity.java), [`NotificationsActivity.java`](app/src/main/java/com/example/campusconnect/NotificationsActivity.java) |
+| **Navigation Drawer** | [`DashboardActivity.java`](app/src/main/java/com/example/campusconnect/DashboardActivity.java), [`activity_dashboard.xml`](app/src/main/res/layout/activity_dashboard.xml), [`layout-land/activity_dashboard.xml`](app/src/main/res/layout-land/activity_dashboard.xml), [`nav_header_dashboard.xml`](app/src/main/res/layout/nav_header_dashboard.xml), [`menu_drawer.xml`](app/src/main/res/menu/menu_drawer.xml) |
+| **Options Menu (Toolbar)** | [`DashboardActivity.java`](app/src/main/java/com/example/campusconnect/DashboardActivity.java), [`menu_dashboard.xml`](app/src/main/res/menu/menu_dashboard.xml), [`menu_courses_standalone.xml`](app/src/main/res/menu/menu_courses_standalone.xml) |
+| **Context Menu (Long-Press)** | [`CoursesAdapter.java`](app/src/main/java/com/example/campusconnect/CoursesAdapter.java), [`CoursesFragment.java`](app/src/main/java/com/example/campusconnect/CoursesFragment.java), [`context_course.xml`](app/src/main/res/menu/context_course.xml) |
+| **Popup Menu (Three-Dot)** | [`CoursesFragment.java`](app/src/main/java/com/example/campusconnect/CoursesFragment.java), [`NotificationsFragment.java`](app/src/main/java/com/example/campusconnect/NotificationsFragment.java), [`item_course.xml`](app/src/main/res/layout/item_course.xml), [`item_notification.xml`](app/src/main/res/layout/item_notification.xml), [`popup_course.xml`](app/src/main/res/menu/popup_course.xml), [`popup_notification.xml`](app/src/main/res/menu/popup_notification.xml) |
+| **Add / Edit Course & Validation** | [`dialog_course_edit.xml`](app/src/main/res/layout/dialog_course_edit.xml), [`CoursesFragment.java`](app/src/main/java/com/example/campusconnect/CoursesFragment.java), [`ValidationUtils.java`](app/src/main/java/com/example/campusconnect/ValidationUtils.java), [`ValidationUtilsTest.java`](app/src/test/java/com/example/campusconnect/ValidationUtilsTest.java) |

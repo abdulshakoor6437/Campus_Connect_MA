@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+    <item
+        android:id="@+id/popup_course_details"
+        android:icon="@drawable/ic_courses"
+        android:title="@string/menu_view_details" />
+    <item
+        android:id="@+id/popup_course_share"
+        android:icon="@drawable/ic_share"
+        android:title="@string/menu_share" />
+    <item
+        android:id="@+id/popup_course_favorite"
+        android:icon="@drawable/ic_star"
+        android:title="@string/menu_mark_favorite" />
+</menu>
+

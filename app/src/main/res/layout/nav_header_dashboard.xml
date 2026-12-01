@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/navHeaderRoot"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:background="@color/primary_container"
+    android:orientation="vertical"
+    android:padding="@dimen/spacing_large">
+
+    <ImageView
+        android:id="@+id/imgNavHeaderAvatar"
+        android:layout_width="64dp"
+        android:layout_height="64dp"
+        android:background="@drawable/bg_circle_avatar"
+        android:contentDescription="@string/cd_profile_avatar"
+        android:padding="@dimen/spacing_small"
+        android:src="@drawable/ic_profile"
+        app:tint="@color/primary" />
+
+    <TextView
+        android:id="@+id/tvNavHeaderName"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="@dimen/spacing_medium"
+        android:textColor="@color/on_primary_container"
+        android:textSize="@dimen/text_title_medium"
+        android:textStyle="bold"
+        tools:text="Abdul Shakoor" />
+
+    <TextView
+        android:id="@+id/tvNavHeaderEmail"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="@dimen/spacing_micro"
+        android:textColor="@color/on_primary_container"
+        android:textSize="@dimen/text_body_medium"
+        tools:text="user@example.com" />
+
+</LinearLayout>
+

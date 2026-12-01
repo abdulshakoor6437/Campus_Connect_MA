@@ -7,7 +7,9 @@
     style="@style/Widget.CampusConnect.Card"
     android:layout_width="match_parent"
     android:layout_height="wrap_content"
-    android:layout_marginBottom="@dimen/spacing_medium">
+    android:layout_marginBottom="@dimen/spacing_medium"
+    android:clickable="true"
+    android:focusable="true">
 
     <LinearLayout
         android:layout_width="match_parent"
@@ -41,6 +43,13 @@
                 android:gravity="center_vertical"
                 android:orientation="horizontal">
 
+                <View
+                    android:id="@+id/viewNotifUnreadDot"
+                    android:layout_width="8dp"
+                    android:layout_height="8dp"
+                    android:layout_marginEnd="@dimen/spacing_micro"
+                    android:background="@drawable/bg_unread_dot" />
+
                 <TextView
                     android:id="@+id/tvNotifTitle"
                     android:layout_width="0dp"
@@ -70,6 +79,17 @@
                 android:textSize="@dimen/text_body_medium"
                 tools:text="Mobile Application Development project report is due at 11:59 PM." />
         </LinearLayout>
+
+        <ImageButton
+            android:id="@+id/btnNotifMore"
+            android:layout_width="36dp"
+            android:layout_height="36dp"
+            android:layout_marginStart="@dimen/spacing_micro"
+            android:background="?attr/selectableItemBackgroundBorderless"
+            android:contentDescription="@string/cd_more_options"
+            android:padding="6dp"
+            android:src="@drawable/ic_more_vert"
+            app:tint="@color/on_surface_variant" />
 
     </LinearLayout>
 </com.google.android.material.card.MaterialCardView>

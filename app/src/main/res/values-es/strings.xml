@@ -169,4 +169,86 @@
     <string name="btn_contact_support">Contactar a Soporte</string>
     <string name="email_support_subject">Solicitud de Soporte CampusConnect</string>
     <string name="toast_support_contact">Escriba a soporte a support@campusconnect.example</string>
+
+    <!-- Assignment 3: Tabs & Navigation Drawer -->
+    <string name="tab_home">Inicio</string>
+    <string name="tab_courses">Cursos</string>
+    <string name="tab_notifications">Notificaciones</string>
+    <string name="nav_drawer_open">Abrir menú lateral</string>
+    <string name="nav_drawer_close">Cerrar menú lateral</string>
+    <string name="nav_section_tabs">Espacio de trabajo</string>
+    <string name="nav_section_more">Servicios del Campus</string>
+    <string name="nav_section_account">Cuenta</string>
+
+    <!-- Assignment 3: Options Menu -->
+    <string name="action_search_courses">Buscar Cursos</string>
+    <string name="search_courses_hint">Buscar por nombre, código o profesor…</string>
+    <string name="action_add_course">Agregar Curso</string>
+    <string name="action_reset_data">Restablecer Datos</string>
+    <string name="action_settings">Configuración</string>
+    <string name="action_logout">Cerrar Sesión</string>
+
+    <!-- Assignment 3: Context & Popup Menus -->
+    <string name="menu_view_details">Ver Detalles</string>
+    <string name="menu_edit">Editar</string>
+    <string name="menu_delete">Eliminar</string>
+    <string name="menu_share">Compartir</string>
+    <string name="menu_mark_favorite">Marcar como Favorito / Completado</string>
+    <string name="menu_unmark_favorite">Quitar de Favoritos / Completados</string>
+    <string name="menu_mark_read">Marcar como Leído</string>
+    <string name="cd_more_options">Más opciones</string>
+    <string name="cd_course_favorite">Indicador de curso favorito</string>
+
+    <!-- Assignment 3: Courses Filter (ArrayAdapter) & Empty State -->
+    <string name="label_course_filter">Filtrar / Ordenar</string>
+    <string name="filter_all_courses">Todos los Cursos</string>
+    <string name="filter_3_credits">3 Horas de Crédito</string>
+    <string name="filter_4_credits">4 Horas de Crédito</string>
+    <string name="filter_favorites">Favoritos / Completados</string>
+    <string name="sort_name_az">Ordenar: Nombre (A–Z)</string>
+    <string name="sort_credits_desc">Ordenar: Créditos (Mayor–Menor)</string>
+    <string name="no_courses">No se encontraron cursos</string>
+
+    <!-- Assignment 3: Course Add / Edit / Details / Delete Dialogs -->
+    <string name="dialog_add_course_title">Agregar Nuevo Curso</string>
+    <string name="dialog_edit_course_title">Editar Curso</string>
+    <string name="hint_course_name">Nombre del Curso</string>
+    <string name="hint_course_code">Código del Curso (ej. CS-401)</string>
+    <string name="hint_course_instructor">Nombre del Instructor</string>
+    <string name="hint_course_credits">Horas de Crédito (1–6)</string>
+    <string name="btn_save">Guardar</string>
+    <string name="btn_cancel">Cancelar</string>
+    <string name="btn_close">Cerrar</string>
+
+    <string name="err_empty_course_name">El nombre del curso es obligatorio</string>
+    <string name="err_empty_course_code">El código del curso es obligatorio</string>
+    <string name="err_empty_instructor">El nombre del instructor es obligatorio</string>
+    <string name="err_invalid_credit_hours">Ingrese entre 1 y 6 horas de crédito</string>
+
+    <string name="dialog_delete_course_title">Eliminar Curso</string>
+    <string name="dialog_delete_course_msg">¿Está seguro de que desea eliminar \"%1$s\"?</string>
+    <string name="dialog_reset_data_title">Restablecer Datos de Demostración</string>
+    <string name="dialog_reset_data_msg">¿Restaurar los 5 cursos y 6 notificaciones predeterminados? Se reemplazarán los cambios.</string>
+    <string name="btn_reset">Restablecer</string>
+
+    <string name="course_details_message">Código: %1$s\nInstructor: %2$s\nHoras de Crédito: %3$d\nEstado: %4$s</string>
+    <string name="status_favorite">Favorito / Completado</string>
+    <string name="status_standard">Activo</string>
+    <string name="share_course_chooser">Compartir Información del Curso</string>
+    <string name="share_course_subject">Curso: %1$s (%2$s)</string>
+    <string name="share_course_text">%1$s (%2$s)\nInstructor: %3$s\nHoras de Crédito: %4$d</string>
+    <string name="err_no_share_app">No hay aplicación disponible para compartir</string>
+
+    <!-- Assignment 3: Feedback Messages -->
+    <string name="msg_course_added">Curso agregado</string>
+    <string name="msg_course_updated">Curso actualizado</string>
+    <string name="msg_course_deleted">Curso eliminado</string>
+    <string name="msg_course_favorite_added">Marcado como favorito / completado</string>
+    <string name="msg_course_favorite_removed">Quitado de favoritos / completados</string>
+    <string name="msg_data_reset">Datos de demostración restaurados</string>
+    <string name="msg_notif_marked_read">Notificación marcada como leída</string>
+    <string name="msg_notif_already_read">La notificación ya estaba leída</string>
+    <string name="msg_notif_deleted">Notificación eliminada</string>
+    <string name="notif_status_read">Leída</string>
+    <string name="notif_status_unread">No leída</string>
 </resources>

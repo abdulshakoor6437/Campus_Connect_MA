@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+    <item
+        android:id="@+id/popup_notif_mark_read"
+        android:icon="@drawable/ic_done"
+        android:title="@string/menu_mark_read" />
+    <item
+        android:id="@+id/popup_notif_delete"
+        android:icon="@drawable/ic_delete"
+        android:title="@string/menu_delete" />
+</menu>
+

@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="utf-8"?>
-<!-- Courses Screen: Displays enrolled courses in a scrollable RecyclerView -->
+<!-- Courses Screen: Thin host Activity embedding CoursesFragment -->
 <LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
     xmlns:app="http://schemas.android.com/apk/res-auto"
     xmlns:tools="http://schemas.android.com/tools"
@@ -10,7 +10,6 @@
     android:orientation="vertical"
     tools:context=".CoursesActivity">
 
-    <!-- Top App Bar / Toolbar with Back Navigation -->
     <com.google.android.material.appbar.MaterialToolbar
         android:id="@+id/toolbarCourses"
         style="@style/Widget.CampusConnect.Toolbar"
@@ -21,16 +20,10 @@
         app:navigationIconTint="@color/on_surface"
         app:title="@string/courses_title" />
 
-    <!-- Enrolled Courses List -->
-    <androidx.recyclerview.widget.RecyclerView
-        android:id="@+id/rvCourses"
+    <androidx.fragment.app.FragmentContainerView
+        android:id="@+id/fragmentContainerCourses"
         android:layout_width="match_parent"
-        android:layout_height="match_parent"
-        android:clipToPadding="false"
-        android:paddingStart="@dimen/screen_padding"
-        android:paddingTop="@dimen/screen_padding"
-        android:paddingEnd="@dimen/screen_padding"
-        android:paddingBottom="@dimen/screen_padding"
-        tools:listitem="@layout/item_course" />
+        android:layout_height="0dp"
+        android:layout_weight="1" />
 
 </LinearLayout>

@@ -63,6 +63,10 @@ public final class ValidationUtils {
         return text != null && !text.toString().trim().isEmpty();
     }
 
+    // Minimum and maximum allowed credit hours for a course
+    public static final int MIN_CREDIT_HOURS = 1;
+    public static final int MAX_CREDIT_HOURS = 6;
+
     /**
      * Checks if given credentials match the hardcoded authentication values.
      *
@@ -73,5 +77,46 @@ public final class ValidationUtils {
     public static boolean checkCredentials(String email, String password) {
         if (email == null || password == null) return false;
         return AUTH_EMAIL.equalsIgnoreCase(email.trim()) && AUTH_PASSWORD.equals(password);
+    }
+
+    /**
+     * Validates that a credit hours integer is within the allowed range (1-6).
+     *
+     * @param creditHours Parsed credit hours
+     * @return true if between MIN_CREDIT_HOURS and MAX_CREDIT_HOURS inclusive
+     */
+    public static boolean isValidCreditHours(int creditHours) {
+        return creditHours >= MIN_CREDIT_HOURS && creditHours <= MAX_CREDIT_HOURS;
+    }
+
+    /**
+     * Parses and validates a credit hours string (non-empty integer between 1 and 6).
+     *
+     * @param creditHoursText User input string
+     * @return true if it parses to an integer in [1, 6]
+     */
+    public static boolean isValidCreditHours(String creditHoursText) {
+        if (!isNotEmpty(creditHoursText)) {
+            return false;
+        }
+        try {
+            int value = Integer.parseInt(creditHoursText.trim());
+            return isValidCreditHours(value);
+        } catch (NumberFormatException e) {
+            return false;
+        }
+    }
+
+    /**
+     * Parses credit hours safely, returning -1 if invalid.
+     *
+     * @param creditHoursText User input string
+     * @return parsed value if valid, or -1 otherwise
+     */
+    public static int parseCreditHours(String creditHoursText) {
+        if (!isValidCreditHours(creditHoursText)) {
+            return -1;
+        }
+        return Integer.parseInt(creditHoursText.trim());
     }
 }
