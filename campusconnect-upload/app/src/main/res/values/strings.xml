@@ -1,0 +1,296 @@
+<resources>
+    <!-- App Details -->
+    <string name="app_name">CampusConnect</string>
+    <string name="app_tagline">Connect. Learn. Succeed.</string>
+    <string name="app_version">v1.0</string>
+
+    <!-- Splash Screen -->
+    <string name="splash_loading">Loading campus resources…</string>
+
+    <!-- Login Activity -->
+    <string name="login_title">Welcome Back</string>
+    <string name="login_subtitle">Sign in to continue to CampusConnect</string>
+    <string name="email_hint">Email Address</string>
+    <string name="password_hint">Password</string>
+    <string name="btn_login">Login</string>
+    <string name="link_create_account">Don\'t have an account? Register</string>
+    <string name="link_forgot_password">Forgot Password?</string>
+
+    <!-- Register Activity -->
+    <string name="register_title">Create Account</string>
+    <string name="register_subtitle">Join the CampusConnect community</string>
+    <string name="name_hint">Full Name</string>
+    <string name="confirm_password_hint">Confirm Password</string>
+    <string name="btn_register">Register</string>
+    <string name="link_already_have_account">Already have an account? Login</string>
+
+    <!-- Forgot Password Activity -->
+    <string name="forgot_password_title">Forgot Password</string>
+    <string name="forgot_password_instruction">Enter your registered email address to receive password reset instructions.</string>
+    <string name="btn_send_reset_link">Send Reset Link</string>
+    <string name="link_back_to_login">Back to Login</string>
+
+    <!-- Reset Password Activity -->
+    <string name="reset_password_title">Reset Password</string>
+    <string name="reset_password_subtitle">Enter and confirm your new secure password.</string>
+    <string name="new_password_hint">New Password</string>
+    <string name="btn_reset_password">Reset Password</string>
+
+    <!-- Dashboard Activity -->
+    <string name="dashboard_title">Dashboard</string>
+    <string name="dashboard_welcome">Welcome, %1$s</string>
+    <string name="module_profile">Profile</string>
+    <string name="module_courses">Courses</string>
+    <string name="module_notifications">Notifications</string>
+    <string name="module_settings">Settings</string>
+    <string name="module_reports">Reports</string>
+    <string name="module_help">Help</string>
+    <string name="action_profile">Profile</string>
+
+    <!-- Profile Activity -->
+    <string name="profile_title">User Profile</string>
+    <string name="label_user_name">Full Name</string>
+    <string name="label_user_email">Email Address</string>
+    <string name="label_role">Role</string>
+    <string name="role_student">Campus Student</string>
+    <string name="label_institution">Institution</string>
+    <string name="institution_name">CampusConnect University</string>
+    <string name="btn_logout">Log Out</string>
+
+    <!-- Validation & Feedback Messages -->
+    <string name="err_empty_name">Name is required</string>
+    <string name="err_empty_email">Email is required</string>
+    <string name="err_invalid_email">Please enter a valid email address</string>
+    <string name="err_empty_password">Password is required</string>
+    <string name="err_password_too_short">Password must be at least 6 characters</string>
+    <string name="err_empty_confirm_password">Please confirm your password</string>
+    <string name="err_passwords_mismatch">Passwords do not match</string>
+    <string name="err_invalid_credentials">Invalid email or password</string>
+
+    <string name="toast_registration_success">Registration successful! Please login.</string>
+    <string name="msg_reset_link_sent">Reset link sent</string>
+    <string name="toast_password_reset_success">Password updated successfully! Please login.</string>
+    <string name="msg_module_clicked">%1$s clicked</string>
+    <string name="toast_logout_success">Logged out successfully</string>
+
+    <!-- Content Descriptions -->
+    <string name="cd_app_logo">CampusConnect Logo</string>
+    <string name="cd_profile_avatar">User Avatar</string>
+    <string name="cd_module_icon">Module Icon</string>
+    <string name="cd_expand_collapse">Toggle answer visibility</string>
+    <string name="cd_course_icon">Course icon</string>
+    <string name="cd_notification_icon">Notification icon</string>
+
+    <!-- Courses Activity -->
+    <string name="courses_title">Courses</string>
+    <string name="courses_subtitle">Enrolled Semester Courses</string>
+    <string name="label_course_code">Code: %1$s</string>
+    <string name="label_instructor">Instructor: %1$s</string>
+    <string name="label_credits">%1$d Credit Hours</string>
+    <string name="course_1_name">Mobile Application Development</string>
+    <string name="course_1_code">CS-401</string>
+    <string name="course_1_instructor">Dr. Alex Turner</string>
+    <string name="course_2_name">Artificial Intelligence</string>
+    <string name="course_2_code">CS-405</string>
+    <string name="course_2_instructor">Prof. Sarah Jenkins</string>
+    <string name="course_3_name">Data Structures</string>
+    <string name="course_3_code">CS-201</string>
+    <string name="course_3_instructor">Dr. David Miller</string>
+    <string name="course_4_name">Database Systems</string>
+    <string name="course_4_code">CS-302</string>
+    <string name="course_4_instructor">Prof. Elena Rostova</string>
+    <string name="course_5_name">Computer Networks</string>
+    <string name="course_5_code">CS-310</string>
+    <string name="course_5_instructor">Dr. Marcus Vance</string>
+
+    <!-- Notifications Activity -->
+    <string name="notifications_title">Notifications</string>
+    <string name="no_notifications">No notifications</string>
+    <string name="notif_1_title">Assignment due tomorrow</string>
+    <string name="notif_1_msg">Mobile Application Development project report is due at 11:59 PM.</string>
+    <string name="notif_1_time">15m ago</string>
+    <string name="notif_2_title">Class rescheduled</string>
+    <string name="notif_2_msg">Database Systems lecture moved to Room 402 on Wednesday at 10:00 AM.</string>
+    <string name="notif_2_time">1h ago</string>
+    <string name="notif_3_title">Exam schedule published</string>
+    <string name="notif_3_msg">Midterm examination dates are now posted on the university student portal.</string>
+    <string name="notif_3_time">3h ago</string>
+    <string name="notif_4_title">Library book reminder</string>
+    <string name="notif_4_msg">Please return \'Clean Architecture\' before Friday to avoid overdue fines.</string>
+    <string name="notif_4_time">Yesterday</string>
+    <string name="notif_5_title">Campus event announcement</string>
+    <string name="notif_5_msg">Annual CodeSprint Hackathon registration closes tonight at midnight.</string>
+    <string name="notif_5_time">2 days ago</string>
+    <string name="notif_6_title">Grade updated</string>
+    <string name="notif_6_msg">Quiz 2 results for Artificial Intelligence have been released.</string>
+    <string name="notif_6_time">3 days ago</string>
+
+    <!-- Settings Activity -->
+    <string name="settings_title">Settings</string>
+    <string name="settings_appearance_header">Appearance &amp; Theme</string>
+    <string name="settings_dark_mode">Dark Mode</string>
+    <string name="settings_dark_mode_desc">Switch between light and dark visual themes</string>
+    <string name="settings_notifications_header">Alerts &amp; Preferences</string>
+    <string name="settings_notifications">Push Notifications</string>
+    <string name="settings_notifications_desc">Receive instant alerts for academic deadlines</string>
+    <string name="settings_about_header">About Application</string>
+    <string name="settings_app_name_label">Application</string>
+    <string name="settings_version_label">Version</string>
+    <string name="toast_notifications_enabled">Notifications enabled</string>
+    <string name="toast_notifications_disabled">Notifications disabled</string>
+
+    <!-- Reports Activity -->
+    <string name="reports_title">Academic Reports</string>
+    <string name="reports_subtitle">Semester Performance Overview</string>
+    <string name="report_attendance_title">Attendance</string>
+    <string name="report_attendance_value">92%</string>
+    <string name="report_attendance_desc">Good standing across all lectures</string>
+    <string name="report_gpa_title">Cumulative GPA</string>
+    <string name="report_gpa_value">3.4 / 4.0</string>
+    <string name="report_gpa_desc">Honor roll academic standing</string>
+    <string name="report_courses_title">Courses Enrolled</string>
+    <string name="report_courses_value">5 Active</string>
+    <string name="report_courses_desc">17 total credit hours this term</string>
+
+    <!-- Help Activity -->
+    <string name="help_title">Help &amp; Support</string>
+    <string name="help_subtitle">Frequently Asked Questions &amp; Support</string>
+    <string name="help_faq_header">Frequently Asked Questions</string>
+    <string name="help_q1">How do I register for new semester courses?</string>
+    <string name="help_a1">Navigate to the Courses module on your dashboard during open registration or consult your academic advisor.</string>
+    <string name="help_q2">Where can I view my latest grade reports?</string>
+    <string name="help_a2">Open the Reports section from your dashboard to view your attendance percentage, cumulative GPA, and course credits.</string>
+    <string name="help_q3">How do I update my profile details?</string>
+    <string name="help_a3">Tap on the Profile card on your dashboard or the profile icon in the toolbar to review your account details.</string>
+    <string name="help_q4">How do I enable Dark Mode?</string>
+    <string name="help_a4">Visit Settings from the dashboard and toggle the Dark Mode switch to immediately apply the dark theme.</string>
+    <string name="help_q5">Who do I contact for technical or academic support?</string>
+    <string name="help_a5">You can contact our campus help desk anytime using the Contact Support button below or via email.</string>
+    <string name="btn_contact_support">Contact Support</string>
+    <string name="email_support_subject">CampusConnect Support Request</string>
+    <string name="toast_support_contact">Contact support at support@campusconnect.example</string>
+
+    <!-- Assignment 3: Tabs & Navigation Drawer -->
+    <string name="tab_home">Home</string>
+    <string name="tab_courses">Courses</string>
+    <string name="tab_notifications">Notifications</string>
+    <string name="nav_drawer_open">Open navigation drawer</string>
+    <string name="nav_drawer_close">Close navigation drawer</string>
+    <string name="nav_section_tabs">Workspace</string>
+    <string name="nav_section_more">Campus Services</string>
+    <string name="nav_section_account">Account</string>
+
+    <!-- Assignment 3: Options Menu -->
+    <string name="action_search_courses">Search Courses</string>
+    <string name="search_courses_hint">Search by name, code, or instructor…</string>
+    <string name="action_add_course">Add Course</string>
+    <string name="action_reset_data">Reset Demo Data</string>
+    <string name="action_settings">Settings</string>
+    <string name="action_logout">Log Out</string>
+
+    <!-- Assignment 3: Context & Popup Menus -->
+    <string name="menu_view_details">View Details</string>
+    <string name="menu_edit">Edit</string>
+    <string name="menu_delete">Delete</string>
+    <string name="menu_share">Share</string>
+    <string name="menu_mark_favorite">Mark as Favorite / Completed</string>
+    <string name="menu_unmark_favorite">Remove Favorite / Completed</string>
+    <string name="menu_mark_read">Mark as Read</string>
+    <string name="cd_more_options">More options</string>
+    <string name="cd_course_favorite">Favorite course indicator</string>
+
+    <!-- Assignment 3: Courses Filter (ArrayAdapter) & Empty State -->
+    <string name="label_course_filter">Filter / Sort</string>
+    <string name="filter_all_courses">All Courses</string>
+    <string name="filter_3_credits">3 Credit Hours</string>
+    <string name="filter_4_credits">4 Credit Hours</string>
+    <string name="filter_favorites">Favorites / Completed</string>
+    <string name="sort_name_az">Sort: Name (A–Z)</string>
+    <string name="sort_credits_desc">Sort: Credits (High–Low)</string>
+    <string name="no_courses">No courses found</string>
+
+    <!-- Assignment 3: Course Add / Edit / Details / Delete Dialogs -->
+    <string name="dialog_add_course_title">Add New Course</string>
+    <string name="dialog_edit_course_title">Edit Course</string>
+    <string name="hint_course_name">Course Name</string>
+    <string name="hint_course_code">Course Code (e.g. CS-401)</string>
+    <string name="hint_course_instructor">Instructor Name</string>
+    <string name="hint_course_credits">Credit Hours (1–6)</string>
+    <string name="btn_save">Save</string>
+    <string name="btn_cancel">Cancel</string>
+    <string name="btn_close">Close</string>
+
+    <string name="err_empty_course_name">Course name is required</string>
+    <string name="err_empty_course_code">Course code is required</string>
+    <string name="err_empty_instructor">Instructor name is required</string>
+    <string name="err_invalid_credit_hours">Enter credit hours between 1 and 6</string>
+
+    <string name="dialog_delete_course_title">Delete Course</string>
+    <string name="dialog_delete_course_msg">Are you sure you want to delete \"%1$s\"?</string>
+    <string name="dialog_reset_data_title">Reset Demo Data</string>
+    <string name="dialog_reset_data_msg">Restore the default 5 courses and 6 notifications? Any changes will be replaced.</string>
+    <string name="btn_reset">Reset</string>
+
+    <string name="course_details_message">Code: %1$s\nInstructor: %2$s\nCredit Hours: %3$d\nStatus: %4$s</string>
+    <string name="status_favorite">Favorite / Completed</string>
+    <string name="status_standard">Active</string>
+    <string name="share_course_chooser">Share Course Info</string>
+    <string name="share_course_subject">Course: %1$s (%2$s)</string>
+    <string name="share_course_text">%1$s (%2$s)\nInstructor: %3$s\nCredit Hours: %4$d</string>
+    <string name="err_no_share_app">No app available to share</string>
+
+    <!-- Assignment 3: Feedback Messages -->
+    <string name="msg_course_added">Course added</string>
+    <string name="msg_course_updated">Course updated</string>
+    <string name="msg_course_deleted">Course deleted</string>
+    <string name="msg_course_favorite_added">Marked as favorite / completed</string>
+    <string name="msg_course_favorite_removed">Removed from favorites / completed</string>
+    <string name="msg_data_reset">Demo data restored</string>
+    <string name="msg_notif_marked_read">Notification marked as read</string>
+    <string name="msg_notif_already_read">Notification already read</string>
+    <string name="msg_notif_deleted">Notification deleted</string>
+    <string name="notif_status_read">Read</string>
+    <string name="notif_status_unread">Unread</string>
+
+    <!-- Smart tools -->
+    <string name="nav_section_tools">Smart Tools</string>
+    <string name="tool_sync">Cloud Sync &amp; Alerts</string>
+    <string name="tool_browser">Mini Browser</string>
+    <string name="tool_map">Campus Map</string>
+    <string name="cloud_url_hint">Firebase database URL (https://…)</string>
+    <string name="btn_sync">Sync courses now</string>
+    <string name="btn_fetch">Fetch announcements (GET)</string>
+    <string name="feedback_hint">Your feedback</string>
+    <string name="btn_send_feedback">Send feedback (POST)</string>
+    <string name="btn_test_alert">Send test alert</string>
+    <string name="sync_status">Local courses: %1$d\nUnsent changes: %2$s\nLast sync: %3$s</string>
+    <string name="sync_never">never</string>
+    <string name="yes">yes</string>
+    <string name="no">no</string>
+    <string name="working">Working…</string>
+    <string name="sync_no_url">Enter your https Firebase database URL first</string>
+    <string name="sync_offline">Cannot reach the server. Your data is saved on this device.</string>
+    <string name="sync_bad_data">The server returned unexpected data</string>
+    <string name="sync_downloaded">Downloaded %1$d courses from the cloud</string>
+    <string name="sync_uploaded">Uploaded %1$d courses to the cloud</string>
+    <string name="sync_changed_meanwhile">Data changed during sync. Sync again.</string>
+    <string name="announcements_added">%1$d new announcements</string>
+    <string name="time_just_now">Just now</string>
+    <string name="feedback_sent">Feedback sent</string>
+    <string name="feedback_failed">Feedback not sent. Check your connection and URL.</string>
+    <string name="err_empty_feedback">Write something first</string>
+    <string name="alert_channel_name">Campus alerts</string>
+    <string name="alert_sync_title">Cloud sync complete</string>
+    <string name="alert_announcement_title">New announcement</string>
+    <string name="alert_test_title">CampusConnect alert</string>
+    <string name="alert_test_message">Device notifications are working.</string>
+    <string name="alert_permission_denied">Notification permission denied</string>
+    <string name="browser_url_hint">Search or enter address</string>
+    <string name="browser_back">Back</string>
+    <string name="browser_forward">Forward</string>
+    <string name="browser_reload">Reload</string>
+    <string name="browser_home">GitHub</string>
+    <string name="browser_portal">Portal</string>
+    <string name="btn_open_maps">Open in Maps app</string>
+    <string name="err_no_app">No app available for this action</string>
+</resources>
